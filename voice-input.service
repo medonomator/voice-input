@@ -1,0 +1,13 @@
+[Unit]
+Description=Voice Input Tool (Ctrl+Alt+P)
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /home/socket/voice-input/voice_input.py
+Restart=on-failure
+RestartSec=5
+Environment=DISPLAY=:0
+
+[Install]
+WantedBy=default.target

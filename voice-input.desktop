@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Voice Input
+Comment=Voice to text with Ctrl+Alt+P
+Exec=/usr/bin/python3 /home/socket/voice-input/voice_input.py
+Hidden=false
+NoDisplay=true
+X-GNOME-Autostart-enabled=true
+StartupNotify=false
+Terminal=false
