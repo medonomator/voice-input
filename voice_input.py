@@ -13,6 +13,10 @@ from threading import Thread, Event
 from datetime import datetime
 from pynput import keyboard
 from openai import OpenAI
+from dotenv import load_dotenv
+
+# Загружаем .env
+load_dotenv(os.path.join(os.path.dirname(__file__), '.env'))
 
 # Логирование в файл
 LOG_FILE = "/home/socket/voice-input/voice.log"
